@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>I'm Sorry</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f7f7f7;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+    .card {
+      background: white;
+      padding: 30px;
+      border-radius: 12px;
+      max-width: 400px;
+      text-align: center;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    }
+    button {
+      margin-top: 20px;
+      padding: 10px 20px;
+      border: none;
+      background: #ff6b6b;
+      color: white;
+      font-size: 16px;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+    .hidden {
+      display: none;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>I'm sorry ❤️</h1>
+    <p>I messed up, and I hurt you. That wasn’t okay.</p>
+    <button onclick="showFix()">What I’m fixing</button>
+    <div id="fixes" class="hidden">
+      <p>✔ Listening better</p>
+      <p>✔ Thinking before speaking</p>
+      <p>✔ Choosing you over my ego</p>
+      <p><strong>You matter to me.</strong></p>
+    </div>
+  </div>
+
+  <script>
+    function showFix() {
+      document.getElementById("fixes").style.display = "block";
+    }
+  </script>
+</body>
+</html>
